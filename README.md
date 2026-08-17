@@ -27,6 +27,7 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php) and sorted by [
 - [Libraries](#libraries)
   - [Models and Textures](#models-and-textures)
   - [Product Catalogues](#product-catalogues)
+  - [Reference Data](#reference-data)
 - [Web Applications](#web-applications)
   - [Design Applications](#design-applications)
   - [Structural Analysis Applications](#structural-analysis-applications)
@@ -156,6 +157,10 @@ Node-based GUIs for data visualizations and generative design.
 
 - [archiproducts](http://www.archiproducts.com/ ) - Worldwide source for architecture and design products.
 - [eboss](http://www.eboss.co.nz/) - New Zealand's leading product suppliers.
+
+## Reference Data
+
+- [conversion-tables](https://github.com/Fluxcotech/conversion-tables) - Unit conversion factors, drawing scale factors and fractional inch tables as JSON and CSV.
 
 # Web Applications
 
