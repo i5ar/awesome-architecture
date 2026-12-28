@@ -150,6 +150,7 @@ Node-based GUIs for data visualizations and generative design.
 - [3D Warehouse](https://3dwarehouse.sketchup.com/)
 - [Blend Swap](http://www.blendswap.com/) - Free Blender 3D assets.
 - [Blender for Architecture](http://blender-archi.tuxfamily.org/) - Architectural design.
+- [Horrd Storefront](https://naurunnahansa.github.io/horrd-plugin/storefront/) - Fit CC0 shop windows around an entrance and export model positions for Blender.
 - [Syncronia](http://www.syncronia.com/)
 
 ## Product Catalogues
